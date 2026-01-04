@@ -1,2 +1,7 @@
-# CMake-CTest-examples
+### CMake-CTest-examples
 CMake CTest Examples
+
+This is easy to understand as well as extensive points, which can be used to add unit tests with CMake in a `C` project. It has some easy to understand examples.
+Also, we are adding more features, and examples, which can be complete solution, and add good examples to the open source projects. 
+
+### This project is growing. We are planning to add more features and examples to this. If you want to add some example, add Pull Request, or if any issues - add issues
