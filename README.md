@@ -12,8 +12,8 @@ Also, we are adding more features, and examples, which can be complete solution,
 - Multiple unit test files, and run individual unit test with `ctest` command
 - CMakelists.txt with sub-folder project
 - Labels
-- concurrent unit test [To-Do]
-- Concurrent code example, to run test against [To-Do]
-- network call [To-Do]
-- Binary file [To-Do]
-- Multi-threaded resource lock/unlock, semaphore [To-Do]
+- concurrent unit test [To Do]
+- Concurrent code example, to run test against [To Do]
+- network call [To Do]
+- Binary file [To Do]
+- Multi-threaded resource lock/unlock, semaphore [To Do]
